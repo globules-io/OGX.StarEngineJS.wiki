@@ -1,5 +1,5 @@
 > OGX StarEngine JS is a multilevel, camera based, fast scrolling isometric gaming engine. 
-> The demo files in this quick start up guide are located here https://github.com/globules-io/OGX.StarEngineJS.demo
+> The demo files in this quick start up guide are located [here](https://github.com/globules-io/OGX.StarEngineJS.demo)
 
 ## Origin
 > It was first created in AS3.0 to make Adobe AIR games. Due to the loss of popularity of Actionscript, this project has been abandoned. This is a mini port to Javascript as some features such as the physic engine will be left out for now.
