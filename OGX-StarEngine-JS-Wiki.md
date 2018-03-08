@@ -8,3 +8,6 @@
 
 ## Maps
 > OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added to another repo and as an online tool.
+
+## Sprites
+> OGX StarEngine use sprite sheets via PixiJS
