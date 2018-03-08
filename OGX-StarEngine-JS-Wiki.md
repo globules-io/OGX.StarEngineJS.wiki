@@ -90,6 +90,15 @@
 	    });				
       }
 
+     function move(){
+	var s = speed;
+	if(dir.x && dir.y){
+		s /= 2;
+	}
+	camera.x += s*dir.x;
+	camera.y += s*dir.y;
+     }
+
      loadMap('map.txt');
 
 ## HTML
