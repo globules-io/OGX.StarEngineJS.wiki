@@ -47,10 +47,10 @@
       }
 
       function start(){
-           engine.renderView();
-	   engine.start();						
-	   var intv = setInterval(move, 10);
-	   $(window).on('keydown', function(__e){
+          engine.renderView();
+          engine.start();						
+	  var intv = setInterval(move, 10);
+	  $(window).on('keydown', function(__e){
 	        switch(__e.keyCode){
 		     case 40:
 		     dir.y = 1;
