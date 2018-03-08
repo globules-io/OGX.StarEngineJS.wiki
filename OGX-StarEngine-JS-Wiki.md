@@ -7,4 +7,4 @@
 > OGX StarEngine JS requires jquery and PixiJS v4
 
 ## Maps
-> OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added as another repo and an online tool.
+> OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added as another repo and as an online tool.
