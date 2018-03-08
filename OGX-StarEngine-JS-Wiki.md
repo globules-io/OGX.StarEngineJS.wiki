@@ -110,6 +110,7 @@
           camera.y += s*dir.y;
      }
 
+     //Load the map
      loadMap('map.txt');
 
 ## HTML
