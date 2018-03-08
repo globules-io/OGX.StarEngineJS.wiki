@@ -11,3 +11,19 @@
 
 ## Sprites
 > OGX StarEngine use sprite sheets via PixiJS
+
+## Syntax
+
+     let config = {container:'canvas', tileSize:77, zoom:1, levels:3, level:0, layer:'tiles', width:840, height:420};	
+     let Engine = new  OGX.StarEngine.PixiTileEngine(config);
+     let mapConverter = new  OGX.StarEngine.MapConverter();
+     let camera = new  OGX.StarEngine.Camera({name:'cam', x:1540+39, y:3080+39, viz:{x:14, y:14}});	
+
+## HTML
+
+     <body>    
+    	<div id="canvas" style="width:840px; height:420px; border:solid 1px #CCC;"></div>
+     </body>
+
+
+
