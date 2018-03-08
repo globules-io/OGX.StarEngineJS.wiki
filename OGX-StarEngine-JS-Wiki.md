@@ -14,6 +14,9 @@
 > OGX StarEngine use sprite sheets via PixiJS
 
 ## Quick Start Up Guide
+     //dir & speed
+     let dir = {x:0, y:0}
+     let speed = 18;		
      
      //Create config
      let config = {
@@ -36,7 +39,7 @@
      let mapConverter = new  OGX.StarEngine.MapConverter();
 
      function loadMap(__file){
-          var d = new Date(); 
+          let d = new Date(); 
 	  $('#load').load('maps/'+__file+'?v='+d.getTime(), function(__data){							
 		$('#load').empty();	
 	        map = mapConverter.convertMap('map', __data);		
@@ -49,7 +52,7 @@
       function start(){
           engine.renderView();
           engine.start();						
-	  var intv = setInterval(move, 10);
+	  let intv = setInterval(move, 10);
 	  $(window).on('keydown', function(__e){
 	        switch(__e.keyCode){
 		     case 40:
@@ -92,7 +95,7 @@
 
 
      function move(){
-          var s = speed;
+          let s = speed;
           if(dir.x && dir.y){
 	       s /= 2;
           }
