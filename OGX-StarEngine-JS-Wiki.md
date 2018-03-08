@@ -13,8 +13,9 @@
 ## Sprites
 > OGX StarEngine use sprite sheets via PixiJS
 
-## Syntax
-
+## Quick Start Up Guide
+     
+     //Create config
      let config = {
           container:'canvas', 
           tileSize:77, 
@@ -26,17 +27,76 @@
           height:420,
           textures:['img/sprites_json/level0', 'img/sprites_json/level1', 'img/sprites_json/level2']
      };	
-     let engine = new  OGX.StarEngine.PixiTileEngine(config);
-     let mapConverter = new  OGX.StarEngine.MapConverter();
+
+     //Init Engine & Camera
+     let engine = new  OGX.StarEngine.PixiTileEngine(config);     
      let camera = new  OGX.StarEngine.Camera({name:'cam', x:1540+39, y:3080+39, viz:{x:14, y:14}});	
-     //....
-     engine.setCamera(camera);
-     engine.setMap(map);
+
+     //Init Map Converter and Load a map
+     let mapConverter = new  OGX.StarEngine.MapConverter();
+
+     function loadMap(__file){
+          var d = new Date(); 
+	  $('#load').load('maps/'+__file+'?v='+d.getTime(), function(__data){							
+		$('#load').empty();	
+	        map = mapConverter.convertMap('map', __data);		
+                engine.setCamera(camera);	
+		engine.setMap(map);					
+		setTimeout(start, 1000);
+	   });
+      }
+
+      function start(){
+           engine.renderView();
+	   engine.start();						
+	   var intv = setInterval(move, 10);
+	   $(window).on('keydown', function(__e){
+	        switch(__e.keyCode){
+		     case 40:
+		     dir.y = 1;
+		     break;
+						
+		     case 38:
+		     dir.y = -1;
+		     break;				
+						
+		     case 37:
+		     dir.x = -1;
+		     break;
+						
+		     case 39:
+		     dir.x = 1;
+		     break;					
+		}			
+	});
+	$(window).on('keyup', function(__e){
+	     switch(__e.keyCode){
+		case 40:
+		dir.y = 0;
+		break;
+						
+		case 38:
+		dir.y = 0;
+		break;
+						
+		case 37:
+		dir.x = 0;
+		break;				
+						
+		case 39:
+		dir.x = 0;
+		break;					
+	     }
+	});				
+     }
+
+     loadMap('map.txt');
 
 ## HTML
 
      <body>    
     	<div id="canvas" style="width:840px; height:420px; border:solid 1px #CCC;"></div>
+        <div id="load" style="display:none;"></div>
      </body>
 
 
