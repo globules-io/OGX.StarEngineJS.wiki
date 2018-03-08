@@ -21,7 +21,7 @@
 ## Future
 > OGX StarEngine JS is currently being rewritten in ES6. 
 
-> We are exploring multi-resolution tiles/groups of tiles for intense zoom in/out, which will also require to review the map editor to be able to edit the map at multiple resolutions. We are also working on catching up with the features the actionscript version has.
+> We are exploring multi-resolution tiles/groups of tiles for intense zoom in/out, which will also require to review the map editor to be able to edit the map at multiple resolutions, which brings a ton of challenges. We are also working on catching up with the features the Actionscript version has.
 
 
 
