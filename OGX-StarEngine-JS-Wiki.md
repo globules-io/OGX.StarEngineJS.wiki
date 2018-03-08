@@ -14,6 +14,6 @@
 > OGX StarEngine use sprite sheets via PixiJS
 
 ## Quick Start Up Guide
-> Check out the index.html file in this repo to run the demo (adjust paths as needed and add jQuery & PixiJS)
+> Check out the index.html file in the demo pack repo to run the engine (adjust paths as needed and add jQuery & PixiJS)
 
 
