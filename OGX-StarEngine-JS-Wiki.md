@@ -68,24 +68,24 @@
 		     dir.x = 1;
 		     break;					
 		}			
-	});
-	$(window).on('keyup', function(__e){
-	     switch(__e.keyCode){
-		case 40:
-		dir.y = 0;
-		break;
+	     });
+	     $(window).on('keyup', function(__e){
+	          switch(__e.keyCode){
+		     case 40:
+		     dir.y = 0;
+		     break;
 						
-		case 38:
-		dir.y = 0;
-		break;
+		     case 38:
+		     dir.y = 0;
+		     break;
 						
-		case 37:
-		dir.x = 0;
-		break;				
+		     case 37:
+		     dir.x = 0;
+		     break;				
 						
-		case 39:
-		dir.x = 0;
-		break;					
+		     case 39:
+		     dir.x = 0;
+		     break;					
 	     }
 	});				
      }
