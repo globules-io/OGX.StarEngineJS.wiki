@@ -1,2 +1,3 @@
 ## Origin
 > OGX StarEngine is a multilevel, camera based, fast scrolling isometric gaming engine. It was first created in AS3.0 to make Adobe AIR games. This is a mini port to Javascript as some features such as the physic engine will be left out for now.
+> OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added as another repo and an online tool.
