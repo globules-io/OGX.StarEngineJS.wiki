@@ -18,4 +18,10 @@
 ## Quick Start Up Guide
 > Check out the [index.html](https://github.com/globules-io/OGX.StarEngineJS.demo/blob/master/index.html) in the demo pack repo to run the engine (adjust paths as needed and add jQuery & PixiJS)
 
+## Future
+> OGX StarEngine JS is currently being rewritten in ES6. 
+
+> We are exploring multi-resolution tiles/groups of tiles for intense zoom in/out, which will also require to review the map editor to be able to edit the map at multiple resolutions. We are also working on catching up with the features the actionscript version has.
+
+
 
