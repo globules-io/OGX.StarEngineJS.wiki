@@ -14,10 +14,23 @@
 
 ## Syntax
 
-     let config = {container:'canvas', tileSize:77, zoom:1, levels:3, level:0, layer:'tiles', width:840, height:420};	
-     let Engine = new  OGX.StarEngine.PixiTileEngine(config);
+     let config = {
+          container:'canvas', 
+          tileSize:77, 
+          zoom:1, 
+          levels:3, 
+          level:0, 
+          layer:'tiles', 
+          width:840, 
+          height:420,
+          textures:['img/sprites_json/level0', 'img/sprites_json/level1', 'img/sprites_json/level2']
+     };	
+     let engine = new  OGX.StarEngine.PixiTileEngine(config);
      let mapConverter = new  OGX.StarEngine.MapConverter();
      let camera = new  OGX.StarEngine.Camera({name:'cam', x:1540+39, y:3080+39, viz:{x:14, y:14}});	
+     //....
+     engine.setCamera(camera);
+     engine.setMap(map);
 
 ## HTML
 
