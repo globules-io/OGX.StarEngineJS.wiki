@@ -35,20 +35,27 @@
      let engine = new  OGX.StarEngine.PixiTileEngine(config);     
      let camera = new  OGX.StarEngine.Camera({name:'cam', x:1540+39, y:3080+39, viz:{x:14, y:14}});	
 
-     //Init Map Converter and Load a map
+     //Init Map Converter
      let mapConverter = new  OGX.StarEngine.MapConverter();
-
-     function loadMap(__file){
+     
+     //Load a map
+     function loadMap(__file, __cb){
           let d = new Date(); 
 	  $('#load').load('maps/'+__file+'?v='+d.getTime(), function(__data){							
 		$('#load').empty();	
-	        map = mapConverter.convertMap('map', __data);		
-                engine.setCamera(camera);	
-		engine.setMap(map);					
-		setTimeout(start, 1000);
+                 onMapLoaded(__data);	        
 	   });
       }
 
+      //Convert map, set map and camera and start
+      function onMapLoaded(__data){
+          map = mapConverter.convertMap('map', __data);		
+          engine.setCamera(camera);	
+          engine.setMap(map);					
+	  setTimeout(start, 1000);
+      }
+
+      //start the engine and catch keys
       function start(){
           engine.renderView();
           engine.start();						
@@ -93,7 +100,7 @@
 	    });				
       }
 
-
+     //Move the camera around
      function move(){
           let s = speed;
           if(dir.x && dir.y){
