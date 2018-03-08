@@ -1,4 +1,3 @@
-> Welcome to the OGX StarEngine JS Wiki!
 > OGX StarEngine JS is a multilevel, camera based, fast scrolling isometric gaming engine. 
 
 ## Origin
