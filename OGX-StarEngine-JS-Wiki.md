@@ -86,9 +86,9 @@
 		     case 39:
 		     dir.x = 0;
 		     break;					
-	     }
-	});				
-     }
+	          }
+	    });				
+      }
 
      loadMap('map.txt');
 
