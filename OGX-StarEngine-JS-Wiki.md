@@ -15,7 +15,7 @@
 > OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added to another repo and as an online tool.
 
 ## Sprites
-> OGX StarEngine use sprite sheets via PixiJS
+> OGX StarEngine uses sprite sheets via PixiJS
 
 ## Quick Start Up Guide
 > Check out the [index.html](https://github.com/globules-io/OGX.StarEngineJS.demo/blob/master/index.html) in the demo pack repo to run the engine (adjust paths as needed and add jQuery & PixiJS)
