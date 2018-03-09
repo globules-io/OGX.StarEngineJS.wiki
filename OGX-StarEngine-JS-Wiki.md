@@ -9,7 +9,7 @@
 > It was able to render more than 8000 zombies walking around a huge map while consuming relatively low resources on a mid-range mobile device. [Video Here](https://www.youtube.com/watch?v=tIwuoY-rAEk)
 
 ## Dependencies
-> OGX StarEngine JS requires [jQuery](https://github.com/jquery/jquery) (temporary) and [PixiJS V4](https://github.com/pixijs/pixi.js). A physic engine might be added at some point.
+> OGX StarEngine JS [PixiJS V4](https://github.com/pixijs/pixi.js). A physic engine might be added at some point.
 
 ## Maps
 > OGX StarEngine uses a proprietary map format and a 2D tool to build maps that is not included in this repo but will be added to another repo and as an online tool.
