@@ -1,4 +1,4 @@
-> OGX StarEngine JS is a multilevel, camera based, fast scrolling isometric gaming engine that can render insanely huge maps with tons of objects. It also including an interior vs exterior rendering modes, multiple cameras and hot swap and more.
+> OGX StarEngine JS is a multilevel, camera based, fast scrolling isometric gaming engine that can render insanely huge maps with tons of objects. It also includes an interior/exterior rendering modes, multiple cameras and hot swap and more.
 > The demo files in this quick start up guide are located [here](https://github.com/globules-io/OGX.StarEngineJS.demo). If you want to see the engine in action, you can go [here](http://www.ericparlier.com/ref/globules_star_engine) - note that there is a rendering offset left on purpose to showcase the way it handles tiles on many levels.
 
 > OGX StarEngine JS is being rebuilt from the ground up and a lot might change including a full conversion to ES6.
